@@ -1,0 +1,164 @@
+.teams {
+  color: #fff;
+  background: #111;
+  padding: 100px 0;
+  font-family: 'Poppins', sans-serif;
+}
+
+.maxWidth {
+  max-width: 1300px;
+  padding: 0 80px;
+  margin: auto;
+}
+
+.title {
+  position: relative;
+  text-align: center;
+  font-size: 40px;
+  font-weight: 500;
+  margin-bottom: 60px;
+  padding-bottom: 20px;
+  font-family: 'Ubuntu', sans-serif;
+  color: #fff;
+}
+
+.title::before {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  width: 280px;
+  height: 3px;
+  background: #fff;
+  transform: translateX(-50%);
+}
+
+.title::after {
+  content: '¿Donde he trabajado?';
+  position: absolute;
+  bottom: -12px;
+  left: 50%;
+  font-size: 20px;
+  color: crimson;
+  padding: 5px;
+  background: #111;
+  transform: translateX(-50%);
+}
+
+.carouselContainer {
+  position: relative;
+  padding: 20px 0 60px 0;
+}
+
+.projectSwiper {
+  width: 100%;
+  height: auto;
+  padding-bottom: 50px;
+  overflow: hidden;
+}
+
+.carouselContainer :global(.swiper-pagination-bullet) {
+  width: 12px;
+  height: 12px;
+  background: crimson;
+  border-radius: 50%;
+  opacity: 0.5;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.carouselContainer :global(.swiper-pagination-bullet-active) {
+  width: 14px;
+  height: 14px;
+  opacity: 1;
+  transform: scale(1);
+  background: transparent;
+  border: 3px solid crimson;
+}
+
+@media (max-width: 690px) {
+  .teams {
+    padding: 50px 0;
+  }
+
+  .maxWidth {
+    padding: 0 23px;
+  }
+
+  .title {
+    font-size: 30px;
+    margin-bottom: 40px;
+  }
+
+  .title::after {
+    font-size: 18px;
+  }
+
+  .carouselContainer {
+    padding: 20px 0 40px 0;
+  }
+}
+
+.projectSlide {
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.projectSlide:hover {
+  transform: translateY(-5px);
+}
+
+.modalContent {
+  color: #fff;
+  max-width: 600px;
+}
+
+.modalContent h3 {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+  color: #fff;
+}
+
+.modalContent .role {
+  font-size: 1.2rem;
+  color: crimson;
+  font-weight: 600;
+
+  margin-bottom: 0.5rem;
+}
+
+.modalContent .period {
+  color: #fff;
+  margin-bottom: 1.5rem;
+  font-size: 0.9rem;
+}
+
+.modalDescription {
+  line-height: 1.6;
+  margin-bottom: 1.5rem;
+}
+
+/* En tu archivo de estilos del modal */
+.modalDescription h1,
+.modalDescription h2,
+.modalDescription h3 {
+  margin: 1em 0 0.5em 0;
+  color: #fff;
+}
+
+.modalDescription ul {
+  padding-left: 1.5em;
+  margin: 0.5em 0;
+}
+
+.modalDescription li {
+  margin-bottom: 0.5em;
+}
+
+.modalDescription blockquote {
+  border-left: 3px solid crimson;
+  padding-left: 1em;
+  margin: 1em 0;
+  color: #aaa;
+  font-style: italic;
+}

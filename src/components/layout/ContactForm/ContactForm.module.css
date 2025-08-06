@@ -1,0 +1,248 @@
+.rightSide {
+  opacity: 0;
+  transform: translateX(50px);
+  transition: all 0.8s ease 0.4s;
+}
+
+.rightSide.animate {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.text {
+  margin-bottom: 30px;
+}
+
+.text h3 {
+  font-size: 28px;
+  font-weight: 600;
+  margin-bottom: 15px;
+  color: #222;
+}
+
+.text p {
+  font-size: 16px;
+  line-height: 1.6;
+  color: #666;
+  margin-bottom: 0;
+}
+
+.successMessage {
+  background: #f0fdf4;
+  border: 1px solid #bbf7d0;
+  color: #166534;
+  padding: 15px 20px;
+  border-radius: 8px;
+  margin-bottom: 25px;
+  font-size: 14px;
+  font-weight: 500;
+  text-align: center;
+  animation: slideInDown 0.5s ease-out;
+}
+
+@keyframes slideInDown {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.inputBox {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}
+
+.input {
+  background: #fff;
+  border: 2px solid #e5e7eb;
+  padding: 15px 20px;
+  font-size: 16px;
+  color: #333;
+  border-radius: 8px;
+  outline: none;
+  transition: all 0.3s ease;
+  font-family: inherit;
+  resize: vertical;
+  min-height: 50px;
+}
+
+.input::placeholder {
+  color: #9ca3af;
+}
+
+.input:focus {
+  border-color: crimson;
+  background: #fff;
+  box-shadow: 0 0 0 3px rgba(220, 20, 60, 0.1);
+}
+
+.input:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  background: #f9fafb;
+}
+
+.input.error {
+  border-color: #ef4444;
+  background: #fef2f2;
+}
+
+.input.error:focus {
+  border-color: #ef4444;
+  box-shadow: 0 0 0 3px rgba(239, 68, 68, 0.1);
+}
+
+.errorText {
+  color: #ef4444;
+  font-size: 12px;
+  margin-top: 5px;
+  font-weight: 500;
+  animation: shake 0.3s ease-in-out;
+}
+
+@keyframes shake {
+  0%,
+  100% {
+    transform: translateX(0);
+  }
+  25% {
+    transform: translateX(-5px);
+  }
+  75% {
+    transform: translateX(5px);
+  }
+}
+
+.button {
+  margin-top: 10px;
+}
+
+.button button {
+  width: 100%;
+  padding: 15px 30px;
+  font-size: 18px;
+  font-weight: 600;
+  color: #fff;
+  background: crimson;
+  border: 2px solid crimson;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-family: inherit;
+  position: relative;
+  overflow: hidden;
+}
+
+.button button::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.2),
+    transparent
+  );
+  transition: left 0.5s;
+}
+
+.button button:hover::before {
+  left: 100%;
+}
+
+.button button:hover {
+  background: #fff;
+  color: crimson;
+  border-color: crimson;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(220, 20, 60, 0.3);
+}
+
+.button button:active {
+  transform: translateY(0);
+}
+
+.button button:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+  background: #9ca3af;
+  border-color: #9ca3af;
+  color: #fff;
+}
+
+.button button:disabled:hover {
+  background: #9ca3af;
+  border-color: #9ca3af;
+  color: #fff;
+}
+
+/* Textarea específico */
+textarea.input {
+  min-height: 120px;
+  resize: vertical;
+  font-family: inherit;
+}
+
+@media (max-width: 690px) {
+  .text h3 {
+    font-size: 24px;
+  }
+
+  .text p {
+    font-size: 15px;
+  }
+
+  .input {
+    padding: 12px 18px;
+    font-size: 15px;
+  }
+
+  .button button {
+    padding: 12px 25px;
+    font-size: 16px;
+  }
+
+  textarea.input {
+    min-height: 100px;
+  }
+}
+
+@media (max-width: 500px) {
+  .text h3 {
+    font-size: 22px;
+  }
+
+  .input {
+    padding: 10px 15px;
+    font-size: 14px;
+  }
+
+  .button button {
+    padding: 10px 20px;
+    font-size: 15px;
+  }
+
+  .errorText {
+    font-size: 11px;
+  }
+
+  textarea.input {
+    min-height: 90px;
+  }
+}

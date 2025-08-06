@@ -1,0 +1,241 @@
+.skills {
+  font-family: 'Poppins', sans-serif;
+  padding: 100px 0;
+}
+
+.maxWidth {
+  max-width: 1300px;
+  padding: 0 80px;
+  margin: auto;
+}
+
+.title {
+  position: relative;
+  text-align: center;
+  font-size: 40px;
+  font-weight: 500;
+  margin-bottom: 60px;
+  padding-bottom: 20px;
+  font-family: 'Ubuntu', sans-serif;
+}
+
+.title::before {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  width: 320px;
+  height: 3px;
+  background: #111;
+  transform: translateX(-50%);
+}
+
+.title::after {
+  content: '¿Que tecnologías domino?';
+  position: absolute;
+  bottom: -12px;
+  left: 50%;
+  font-size: 20px;
+  color: crimson;
+  padding: 5px;
+  background: #fff;
+  transform: translateX(-50%);
+}
+
+/*.skillsContent {*/
+/*  display: flex;*/
+/*  flex-wrap: wrap;*/
+/*  align-items: center;*/
+/*  justify-content: space-between;*/
+/*}*/
+
+/*.skillsContentColumn {*/
+/*  width: calc(50% - 30px);*/
+/*}*/
+
+/*.skillsContentLeftTitle {*/
+/*  font-size: 20px;*/
+/*  font-weight: 600;*/
+/*  margin-bottom: 10px;*/
+/*}*/
+
+/*.skillsContentLeftSummary {*/
+/*  text-align: justify;*/
+/*  margin-bottom: 20px;*/
+/*}*/
+
+/*.skillsContentLeftLink {*/
+/*  display: inline-block;*/
+/*  background: crimson;*/
+/*  color: #fff;*/
+/*  font-size: 18px;*/
+/*  font-weight: 500;*/
+/*  padding: 8px 16px;*/
+/*  margin-top: 20px;*/
+/*  border-radius: 6px;*/
+/*  border: 2px solid crimson;*/
+/*  transition: all 0.3s ease;*/
+/*  text-decoration: none;*/
+/*}*/
+
+/*.skillsContentLeftLink:hover {*/
+/*  color: crimson;*/
+/*  background: none;*/
+/*}*/
+/*!* Responsive Design *!*/
+/*@media (max-width: 947px) {*/
+/*  .skillsContentColumn {*/
+/*    width: 100%;*/
+/*    margin-bottom: 35px;*/
+/*  }*/
+/*}*/
+
+/*@media (max-width: 690px) {*/
+/*  .maxWidth {*/
+/*    padding: 0 23px;*/
+/*  }*/
+/*}*/
+
+/* src/sections/Skills/Skills.module.css */
+
+.skillsSection {
+  background-color: #f9f9f9;
+  padding: 80px 20px;
+}
+
+.titleContainer {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.titleContainer h2 {
+  font-size: 2.5rem;
+  color: #111;
+}
+
+.skillsContainer {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+/*.mainCategory {*/
+/*  background-color: #fff;*/
+/*  padding: 30px;*/
+/*  border-radius: 8px;*/
+/*  box-shadow: 0 4px 12px rgba(0,0,0,0.05);*/
+/*}*/
+
+/*.mainCategoryTitle {*/
+/*  font-size: 2rem;*/
+/*  color: #111;*/
+/*  border-bottom: 2px solid #00ff99;*/
+/*  padding-bottom: 10px;*/
+/*  margin-bottom: 20px;*/
+/*  display: flex;*/
+/*  align-items: center;*/
+/*}*/
+
+/*.categoryIcon {*/
+/*  margin-right: 15px;*/
+/*  font-size: 1.8rem;*/
+/*  color: crimson;*/
+/*}*/
+
+.subCategory {
+  margin-bottom: 20px;
+}
+
+.subCategory:last-child {
+  margin-bottom: 0;
+}
+
+.subCategoryTitle {
+  font-size: 1.2rem;
+  color: #333;
+  margin-bottom: 15px;
+  font-weight: 600;
+}
+
+.technologiesList {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.technologyTag {
+  background-color: #edf2f7;
+  color: #4a5568;
+  padding: 6px 14px;
+  border-radius: 16px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  transition: all 0.2s ease-in-out;
+}
+
+.technologyTag:hover {
+  background-color: crimson;
+  color: #edf2f7;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.mainCategory {
+  background-color: #fff;
+  padding: 0; /* Quitamos el padding para que el título ocupe todo el ancho */
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+  overflow: hidden; /* Importante para que el contenido no se desborde al colapsar */
+}
+
+.mainCategoryTitle {
+  font-size: 2rem;
+  color: #111;
+  padding: 25px 30px; /* Le damos el padding al título */
+  margin: 0;
+  border-bottom: 2px solid transparent; /* Borde transparente por defecto */
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between; /* Para separar el título del ícono chevron */
+  cursor: pointer; /* Cambia el cursor para indicar que es clickeable */
+  transition: border-color 0.3s ease;
+}
+
+.titleContent {
+  display: flex;
+  align-items: center;
+}
+
+.categoryIcon {
+  margin-right: 15px;
+  font-size: 1.8rem;
+  color: crimson;
+}
+
+/* --- NUEVOS ESTILOS PARA LA FUNCIONALIDAD DE ACORDEÓN --- */
+
+.accordionIcon {
+  font-size: 1.2rem;
+  color: crimson;
+  transition: transform 0.3s ease-in-out; /* Animación para la rotación */
+}
+
+.accordionIcon.active {
+  transform: rotate(180deg); /* Rota el ícono cuando el acordeón está abierto */
+}
+
+.accordionContent {
+  max-height: 0; /* Por defecto, el contenido está colapsado */
+  overflow: hidden; /* Oculta el contenido */
+  transition: max-height 0.4s ease-in-out, padding 0.4s ease-in-out; /* Animación suave */
+}
+
+.accordionContent.active {
+  max-height: 1000px; /* Una altura máxima suficientemente grande para el contenido */
+  padding: 0 30px 30px 30px; /* Añade padding solo cuando está activo */
+  border-top: 1px solid #eee; /* Línea separadora */
+}
+

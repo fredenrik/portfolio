@@ -1,0 +1,182 @@
+.card {
+  background: #222;
+  border-radius: 6px;
+  padding: 25px 35px;
+  text-align: center;
+  overflow: hidden;
+  transition: all 0.3s ease;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  opacity: 0;
+  transform: translateY(30px);
+}
+
+.card:hover {
+  background: crimson;
+  transform: translateY(-10px);
+  box-shadow: 0 15px 35px rgba(220, 20, 60, 0.3);
+}
+
+.animate {
+  opacity: 1;
+  transform: translateY(0);
+  animation: slideInUp 0.6s ease-out forwards;
+}
+
+.box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  height: 100%;
+}
+
+.cardImg {
+  background: #fff;
+  height: 150px;
+  width: 150px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 5px solid crimson;
+  margin-bottom: 15px;
+  transition: all 0.3s ease;
+}
+
+.cardImg:hover {
+  border-color: #fff;
+  transform: scale(1.05);
+}
+
+.text {
+  font-size: 25px;
+  font-weight: 500;
+  margin: 10px 0 7px 0;
+  color: #fff;
+  transition: all 0.3s ease;
+}
+
+.period {
+  font-size: 12px;
+  color: #fff;
+  margin-bottom: 4px;
+  /*margin-bottom: 15px;*/
+  /*font-weight: 500;*/
+  transition: all 0.3s ease;
+}
+
+.role {
+  font-size: 18px;
+  color: crimson;
+  margin-bottom: 15px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.card:hover .role {
+  color: #222;
+}
+
+.description {
+  font-size: 14px;
+  line-height: 1.6;
+  /*text-align: justify ;*/
+  margin-bottom: 20px;
+  color: #ccc;
+  flex-grow: 1;
+  transition: all 0.3s ease;
+}
+
+.labelMainAchievements {
+  font-size: 14px;
+  font-weight: 600;
+  color: #fff;
+}
+
+.card:hover .description {
+  color: #f0f0f0;
+}
+
+.socialLinks {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  margin-top: auto;
+  padding-top: 15px;
+}
+
+.socialLinks a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  background: crimson;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 50%;
+  transition: all 0.3s ease;
+  font-size: 16px;
+}
+
+/*.socialLinks a:hover,*/
+/*.card:hover .socialLinks a {*/
+/*    background: #fff;*/
+/*    color: crimson;*/
+/*    transform: scale(1.15) rotate(360deg);*/
+/*}*/
+
+.card:hover .socialLinks a {
+  background: #d01036;
+  color: #fff;
+  transform: scale(1.2);
+}
+
+@media (max-width: 500px) {
+  .card {
+    padding: 20px 25px;
+  }
+
+  .card img {
+    height: 120px;
+    width: 120px;
+  }
+
+  .text {
+    font-size: 22px;
+  }
+
+  .role {
+    font-size: 16px;
+  }
+
+  .description {
+    font-size: 13px;
+  }
+
+  .socialLinks a {
+    width: 35px;
+    height: 35px;
+    font-size: 14px;
+  }
+}
+
+/* Loading state para imágenes */
+.card img {
+  background: #333 linear-gradient(90deg, #333 0px, #444 40px, #333 80px);
+  background-size: 200px;
+  animation: loading 1.2s ease-in-out infinite;
+}
+
+.card img[src] {
+  background: none;
+  animation: none;
+}
+
+@keyframes loading {
+  0% {
+    background-position: -200px 0;
+  }
+  100% {
+    background-position: 200px 0;
+  }
+}

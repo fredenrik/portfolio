@@ -1,0 +1,112 @@
+.navbar {
+  position: fixed;
+  width: 100%;
+  z-index: 999;
+  padding: 30px 0;
+  font-family: 'Ubuntu', sans-serif;
+  transition: all 0.3s ease;
+}
+
+.sticky {
+  padding: 15px 0;
+  background: crimson;
+}
+
+.maxWidth {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 1300px;
+  padding: 0 80px;
+  margin: auto;
+}
+
+.logoLink {
+  color: #fff;
+  font-size: 35px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.logoText {
+  color: crimson;
+  transition: all 0.3s ease;
+}
+
+.stickyLogoText {
+  color: #fff;
+}
+
+.menu {
+  list-style: none;
+  display: flex;
+  margin: 0;
+  padding: 0;
+}
+
+.menuItem {
+  display: inline-block;
+}
+
+.menuItemLink {
+  display: block;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 500;
+  margin-left: 25px;
+  transition: color 0.3s ease;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.menuItemLink:hover {
+  color: crimson;
+}
+
+.stickyMenuItemLink:hover {
+  color: #fff;
+}
+
+.menuBtn {
+  color: #fff;
+  font-size: 23px;
+  cursor: pointer;
+  display: none;
+}
+
+@media (max-width: 947px) {
+  .menuBtn {
+    display: block;
+    z-index: 999;
+  }
+
+  .menuBtnImgActive:before {
+    content: '\f00d';
+  }
+
+  .menu {
+    position: fixed;
+    height: 100vh;
+    width: 100%;
+    left: -100%;
+    top: 0;
+    background: #111;
+    text-align: center;
+    padding-top: 80px;
+    transition: all 0.3s ease;
+  }
+
+  .menuActive {
+    left: 0;
+  }
+
+  .menuItem {
+    display: block;
+  }
+
+  .menuItemLink {
+    display: inline-block;
+    margin: 20px 0;
+    font-size: 25px;
+  }
+}
